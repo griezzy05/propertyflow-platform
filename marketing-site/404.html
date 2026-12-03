@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f0">
+  <title>Page not found | PropertyFlow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="not-found">
+    <a class="brand" href="/" aria-label="PropertyFlow home"><span class="brand-mark" aria-hidden="true">P</span><span>Property<span class="brand-light">Flow</span></span></a>
+    <p class="eyebrow">404 · Page not found</p>
+    <h1>This page seems to have moved.</h1>
+    <p>Let’s get you back to PropertyFlow and the information you need.</p>
+    <a class="button button-primary" href="/">Back to the home page <span aria-hidden="true">→</span></a>
+  </main>
+  <style>
+    .not-found { display: flex; min-height: 100vh; width: min(620px, calc(100% - 40px)); flex-direction: column; align-items: flex-start; justify-content: center; margin-inline: auto; }
+    .not-found .brand { margin-bottom: 65px; }
+    .not-found .eyebrow { margin-bottom: 12px; }
+    .not-found h1 { max-width: 560px; margin-bottom: 15px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(42px, 8vw, 64px); font-weight: 500; letter-spacing: -2px; }
+    .not-found p:not(.eyebrow) { max-width: 430px; margin-bottom: 25px; color: var(--muted); }
+    @media (max-width: 420px) { .not-found .brand { margin-bottom: 46px; } }
+  </style>
+</body>
+</html>

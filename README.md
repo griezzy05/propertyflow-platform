@@ -1,5 +1,17 @@
 # PropertyFlow
 
+## Public marketing website
+
+The `marketing-site/` directory provides PropertyFlow's standalone, plain HTML marketing website. It has no build step or external runtime dependencies. Deploy it separately on Render while keeping the existing Node.js application and the rest of this repository private:
+
+1. Create a **Static Site** from this repository.
+2. Set **Root Directory** to `marketing-site`.
+3. Leave the **Build Command** empty.
+4. Set the **Publish Directory** to `.`.
+5. Keep the existing web service and its environment variables unchanged. Setting the static site's root directory avoids publishing backend source and internal documentation.
+
+The website's own [README](marketing-site/README.md) contains these Render settings. The site includes a `404.html` page, responsive layouts, and a browser-based read-aloud control. Replace the explicitly requested contact and company placeholders only after the correct details are provided. M-Pesa is described as being tested, not live.
+
 PropertyFlow is a role-based property-management web application. It includes a Node.js API and browser frontend for the platform developer, property owners, tenants, and agents. Property owner and delegated administrator are one operational role; the developer creates owner accounts directly.
 
 Before continuing development, read [the final product design](docs/FINAL_SYSTEM_DESIGN.md). It defines the four-dashboard model, the owner/caretaker permission split, unit-level rent and lease rules, QR-code identity, tenant onboarding, phone-first behavior, and detailed Mermaid flowcharts for setup, access, notifications, and day-to-day property operations.
